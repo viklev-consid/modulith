@@ -72,6 +72,7 @@ services:
       Modules__Users__DataProtectionKeyRingPath: /var/lib/modulith/dataprotection
       Modules__Users__TotpIssuer: ${TOTP_ISSUER:-Intraktiv Modulith}
       Modules__Users__AdminBootstrap__Enabled: ${ADMIN_BOOTSTRAP_ENABLED:-false}
+      Modules__Users__AdminBootstrap__Email: ${ADMIN_BOOTSTRAP_EMAIL:-}
       Modules__Notifications__Smtp__Host: ${SMTP_HOST:?Set SMTP_HOST in Coolify}
       Modules__Notifications__Smtp__Port: ${SMTP_PORT:-587}
       Modules__Notifications__Smtp__UseStartTls: ${SMTP_USE_STARTTLS:-true}
